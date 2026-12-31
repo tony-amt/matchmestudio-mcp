@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.matchmestudio/matchmestudio-mcp",
+  "description": "27-tool hosted MCP server to plan, quote, generate 480p AI video ads & stories (3 cr/s), upscale to 1080p, and dub audio.",
+  "version": "1.0.0",
+  "websiteUrl": "https://matchmestudio.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://matchmestudio.com/api/mcp"
+    }
+  ]
+}
