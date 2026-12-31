@@ -5,6 +5,7 @@ Official hosted **Streamable HTTP MCP server** for [**MatchMeStudio**](https://m
 - **Hosted MCP Endpoint (`Streamable HTTP`)**: `https://matchmestudio.com/api/mcp`
 - **30-Second Token & Setup Guide**: https://matchmestudio.com/mcp
 - **Pricing & Free Trial**: https://matchmestudio.com/pricing
+- **90-Second Live Walkthrough Video (YouTube)**: https://www.youtube.com/watch?v=GdbpnV2rDXY
 
 ## Why MatchMeStudio MCP?
 
@@ -50,24 +51,3 @@ bearer_token_env_var = "MATCHMESTUDIO_MCP_TOKEN"
 ```json
 {
   "mcpServers": {
-    "matchmestudio": {
-      "httpUrl": "https://matchmestudio.com/api/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_MCP_TOKEN"
-      }
-    }
-  }
-}
-```
-
-## Verify Connection (0 Credits)
-
-Ask your agent:
-> Check my MatchMeStudio credit balance and list the available video models without spending any credits.
-
-## Links
-
-- Homepage: https://matchmestudio.com
-- Product Video Ads: https://matchmestudio.com/product-ads
-- AI Story Studio: https://matchmestudio.com/story
-- Free 9:16 Safe-Zone Checker: https://matchmestudio.com/tools/9-16-video-cropper
