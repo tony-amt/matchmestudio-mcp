@@ -1,5 +1,7 @@
 # MatchMeStudio MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tony-amt-matchmestudio-mcp-42849a0b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tony-amt-matchmestudio-mcp-42849a0b)
+
 Official hosted **Streamable HTTP MCP server** for [**MatchMeStudio**](https://matchmestudio.com) — giving AI coding and creative agents (**Claude Code, ChatGPT/Codex, Cursor, Antigravity**) **27 production tools** to plan, quote, generate, upscale, and dub vertical and horizontal videos.
 
 - **Hosted MCP Endpoint (`Streamable HTTP`)**: `https://matchmestudio.com/api/mcp`
